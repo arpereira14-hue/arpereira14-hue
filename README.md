@@ -1,12 +1,6 @@
 <!-- Banner superior -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:3b82f6&height=220&section=header&text=Alex%20Pereira&fontSize=58&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Desarrollador%20Web&descSize=20&descAlignY=58" alt="Banner" />
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=60A5FA&center=true&vCenter=true&width=520&lines=Construyendo+sistemas+web+con+Angular;APIs+con+NestJS+%2B+PostgreSQL;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80" alt="Typing SVG" />
-
-</div>
-
 <br/>
 
 ## 🧑‍💻 Sobre mí
@@ -44,10 +38,7 @@ const alex: Developer = {
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arpereira14-hue&theme=react-dark&bg_color=0d1117&color=60a5fa&line=3b82f6&point=ffffff&area=true&area_color=3b82f6&hide_border=true&radius=8&custom_title=Contribuciones%20recientes" alt="Gráfica de actividad" />
-
 <img src="https://streak-stats.demolab.com?user=arpereira14-hue&theme=github-dark-blue&background=0d1117&ring=3b82f6&fire=60a5fa&currStreakNum=ffffff&sideNums=60a5fa&hide_border=true&border_radius=8&locale=es" alt="Racha de contribuciones" />
-
 </div>
 
 <br/>
